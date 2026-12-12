@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Dosar digital despre Dorsala Europeană, între Londra și Milano.">
+  <title>Dorsala Europeană | Londra–Milano</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Biblioteci externe pentru hartă și grafice -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+  <header class="hero" id="acasa">
+    <nav class="navbar" aria-label="Navigare principală">
+      <a class="logo" href="#acasa">BANANA ALBASTRĂ</a>
+      <button class="menu-toggle" aria-label="Deschide meniul">☰</button>
+      <div class="nav-links">
+        <a href="#analiza">Analiză</a>
+        <a href="#harta">Hartă</a>
+        <a href="#statistici">Statistici</a>
+        <a href="#infrastructura">Infrastructură</a>
+        <a href="#mediu">Mediu</a>
+        <a href="#concluzii">Concluzii</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">GRUPA 3 • DOSAR DIGITAL</p>
+      <h1>Dorsala Europeană</h1>
+      <h2>Banana Albastră:<br>Londra – Milano</h2>
+      <p id="rezumat"></p>
+      <a class="button" href="#analiza">Explorează dosarul</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="analiza" class="section">
+      <p class="eyebrow">01 • LOCALIZARE</p>
+      <h2>O regiune urbană policentrică și transfrontalieră</h2>
+      <div id="localizare" class="text-content"></div>
+      <div id="orase" class="card-grid"></div>
+    </section>
+
+    <section id="harta" class="section section-dark">
+      <p class="eyebrow">02 • CARTOGRAFIERE</p>
+      <h2>Structura spațială a regiunii</h2>
+      <div class="map-legend">
+        <span>● Nuclee urbane</span>
+        <span class="road">━ Transport rutier/feroviar</span>
+        <span class="water">━ Axe navale</span>
+        <span class="area"> Aria de polarizare</span>
+      </div>
+      <div id="map" role="application" aria-label="Hartă interactivă"></div>
+    </section>
+
+    <section id="statistici" class="section">
+      <p class="eyebrow">03 • DATE ȘI TENDINȚE</p>
+      <h2>Indicatori statistici</h2>
+      <div id="tabel-statistici" class="table-wrapper"></div>
+<div class="charts">
+  <div class="chart-box">
+    <canvas id="populatieChart"></canvas>
+  </div>
+  <div class="chart-box">
+    <canvas id="sectoareChart"></canvas>
+  </div>
+  <div class="chart-box chart-wide">
+    <canvas id="comparatieChart"></canvas>
+  </div>
+</div>
+      <div id="proiectie2050" class="highlight-card"></div>
+    </section>
+
+    <section id="infrastructura" class="section section-light">
+      <p class="eyebrow">04 • FUNCȚII URBANE</p>
+      <h2>Conectivitate, economie și fluxuri</h2>
+      <div id="infrastructura-content" class="card-grid"></div>
+    </section>
+
+    <section id="mediu" class="section">
+      <p class="eyebrow">05 • SUSTENABILITATE</p>
+      <h2>Probleme și soluții</h2>
+      <div id="mediu-content" class="table-wrapper"></div>
+    </section>
+
+    <section id="concluzii" class="section section-dark">
+      <p class="eyebrow">06 • CONCLUZII</p>
+      <div id="concluzii-content"></div>
+    </section>
+
+    <section id="surse" class="section">
+      <p class="eyebrow">07 • DOCUMENTARE</p>
+      <h2>Surse și bibliografie</h2>
+      <ul id="surse-list" class="sources"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dosar digital educațional • Dorsala Europeană • Londra–Milano</p>
+  </footer>
+
+  <button id="backTop" class="back-top" aria-label="Înapoi sus">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

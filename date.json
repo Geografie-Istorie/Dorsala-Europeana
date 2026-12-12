@@ -1,0 +1,78 @@
+{
+  "introducere": {
+    "rezumat": "Dorsala Europeană, numită și Banana Albastră, este o axă urbană și economică ce se întinde aproximativ de la Londra la Milano. Ea traversează sau conectează teritorii din Regatul Unit, Țările de Jos, Belgia, Germania, Elveția și Italia. Regiunea nu este o unitate administrativă, ci un spațiu funcțional alcătuit din metropole, orașe industriale, porturi, aeroporturi și coridoare de transport. Londra, Bruxelles, Amsterdam, Rotterdam, Frankfurt, Zürich și Milano îndeplinesc funcții complementare în finanțe, administrație, industrie, logistică, cercetare și cultură. Caracterul policentric permite distribuirea activităților între mai multe centre, iar integrarea transfrontalieră facilitează circulația persoanelor, mărfurilor, capitalului și informațiilor."
+  },
+  "localizare": {
+    "text": "Axa este localizată în vestul și centrul Europei, între estuarul Tamisei și Câmpia Padului. Limitele sunt aproximative și includ sud-estul Regatului Unit, coridorul Bruxelles–Amsterdam–Rotterdam, valea Rinului, nordul Elveției și nordul Italiei."
+  },
+  "orase": [
+    {"nume":"Londra","populatie":"aprox. 14,8 milioane (2023)","rol":"centru financiar și cultural global","imagine":"images/londra.jpg","coordonate":[51.5072,-0.1276]},
+    {"nume":"Bruxelles","populatie":"aprox. 2,1 milioane (2023)","rol":"centru politic și administrativ european","imagine":"images/bruxelles.jpg","coordonate":[50.8503,4.3517]},
+    {"nume":"Amsterdam","populatie":"aprox. 2,5 milioane (2023)","rol":"servicii, tehnologie și economie creativă","imagine":"images/amsterdam.jpg","coordonate":[52.3676,4.9041]},
+    {"nume":"Rotterdam","populatie":"aprox. 1,3 milioane (2023)","rol":"port și platformă logistică europeană","imagine":"images/rotterdam.jpg","coordonate":[51.9244,4.4777]},
+    {"nume":"Frankfurt","populatie":"aprox. 2,5 milioane (2023)","rol":"finanțe, transport aerian și servicii","imagine":"images/frankfurt.jpg","coordonate":[50.1109,8.6821]},
+    {"nume":"Zürich","populatie":"aprox. 1,5 milioane (2023)","rol":"finanțe, cercetare și inovație","imagine":"images/zurich.jpg","coordonate":[47.3769,8.5417]},
+    {"nume":"Milano","populatie":"aprox. 4,3 milioane (2023)","rol":"industrie avansată, modă și servicii","imagine":"images/milano.jpg","coordonate":[45.4642,9.1900]}
+  ],
+  "transport": [
+    {"nume":"Coridor rutier și feroviar Londra–Bruxelles–Milano","tip":"terestru","coordonate":[[51.51,-0.13],[50.85,4.35],[50.11,8.68],[47.38,8.54],[45.46,9.19]]},
+    {"nume":"Axa navală Rin–Rotterdam–Anvers","tip":"naval","coordonate":[[51.92,4.48],[51.22,4.40],[50.94,4.40],[50.11,8.68]]},
+    {"nume":"Coridor alpin Zürich–Milano","tip":"terestru","coordonate":[[47.38,8.54],[46.55,8.56],[45.46,9.19]]}
+  ],
+  "ariaPolarizare":[[52.8,-1.5],[53.2,5.0],[51.5,10.5],[45.0,10.5],[44.5,7.0],[47.0,5.5],[50.0,2.0]],
+  "statistici": [
+    {"indicator":"Populație urbană funcțională","valoare":"aprox. 110 milioane","an":2023,"sursa":"Eurostat – urban audit; delimitare funcțională aproximativă"},
+    {"indicator":"Suprafață analizată","valoare":"aprox. 350.000 km²","an":2023,"sursa":"Estimare cartografică pe baza regiunilor NUTS 2 incluse"},
+    {"indicator":"Densitate medie","valoare":"aprox. 315 loc./km²","an":2023,"sursa":"Calcul derivat din valorile de mai sus"},
+    {"indicator":"PIB total","valoare":"nu există o valoare oficială unică","an":2023,"sursa":"Eurostat – PIB regional NUTS 2"},
+    {"indicator":"PIB/locuitor","valoare":"variază substanțial între regiuni","an":2023,"sursa":"Eurostat – PIB regional"},
+    {"indicator":"Creștere anuală","valoare":"se calculează separat pentru fiecare regiune","an":2023,"sursa":"Eurostat – conturi regionale"}
+  ],
+  "infrastructura": [
+    {"titlu":"Finanțe și servicii","text":"Londra, Frankfurt și Zürich concentrează bănci, burse, asigurări și servicii pentru întreprinderi."},
+    {"titlu":"Porturi și logistică","text":"Rotterdam și Anvers conectează transportul maritim cu Rinul, calea ferată și rețelele rutiere."},
+    {"titlu":"Aeroporturi","text":"Londra Heathrow, Amsterdam Schiphol, Frankfurt și Zürich susțin fluxurile internaționale de persoane și mărfuri."},
+    {"titlu":"Navetism și coridoare","text":"Rețelele feroviare de mare viteză și autostrăzile facilitează navetismul, schimburile comerciale și circulația informației."}
+  ],
+"mediu": [
+  {
+    "problema": "Poluarea aerului",
+    "cauze": "Trafic rutier intens, transport de marfă și încălzirea clădirilor",
+    "efecte": "Riscuri pentru sănătate și emisii ridicate de gaze cu efect de seră",
+    "solutii": "Transport public electric, zone cu emisii reduse și piste pentru biciclete",
+    "exemple": "Londra, Amsterdam și Milano",
+    "surse": "Agenția Europeană de Mediu, 2023"
+  },
+  {
+    "problema": "Congestia și navetismul",
+    "cauze": "Concentrarea locurilor de muncă și deplasările zilnice între suburbii și centre",
+    "efecte": "Pierdere de timp, zgomot și consum suplimentar de combustibil",
+    "solutii": "Trenuri regionale, intermodalitate și telemuncă",
+    "exemple": "Coridoarele Londra–Bruxelles și Milano–Zürich",
+    "surse": "Comisia Europeană – TEN-T, 2024"
+  },
+  {
+    "problema": "Presiunea asupra porturilor și râurilor",
+    "cauze": "Creșterea transportului de mărfuri și a activităților logistice",
+    "efecte": "Emisii, zgomot și afectarea ecosistemelor acvatice",
+    "solutii": "Eficientizarea porturilor, combustibili mai curați și transport feroviar",
+    "exemple": "Porturile Rotterdam și Anvers",
+    "surse": "Port of Rotterdam și Port of Antwerp-Bruges, 2023"
+  }
+],
+  "grafice": {
+    "populatie":{"ani":["1975","1985","1995","2005","2015","2023"],"valori":[78,82,87,94,103,110]},
+    "sectoare":{"etichete":["Servicii","Industrie","Logistică","Agricultură"],"valori":[68,19,10,3]},
+    "comparatie":{"orase":["Londra","Milano","Frankfurt","Amsterdam","Bruxelles","Zürich","Rotterdam"],"populatie":[14.8,4.3,2.5,2.5,2.1,1.5,1.3],"pib":[801,228,189,121,85,125,72]}
+  },
+  "proiectie2050":"Exemplu de scenariu, nu prognoză oficială: P(t) = P0 × (1 + r)^t. Pentru P0 = 110 milioane, r = 0,003 și t = 27, rezultă aproximativ 119,3 milioane în 2050.",
+  "concluzii":{"text":"Dorsala Europeană rămâne un spațiu competitiv datorită conectivității, diversității economice și cooperării transfrontaliere. Policentrismul distribuie funcțiile și reduce dependența de un singur oraș, dar produce și diferențe regionale, presiune asupra locuințelor și trafic."},
+  "surse":[
+    {"nume":"Eurostat – Regional statistics","url":"https://ec.europa.eu/eurostat/web/regions/data/database","an":2023},
+    {"nume":"Comisia Europeană – TEN-T","url":"https://transport.ec.europa.eu/transport-themes/infrastructure-and-investment/trans-european-transport-network-ten-t_en","an":2024},
+    {"nume":"OECD – Metropolitan areas","url":"https://www.oecd.org/regional/regional-statistics/ metropolitan-database.htm","an":2023},
+    {"nume":"Port of Rotterdam – statistici","url":"https://www.portofrotterdam.com/en/our-port/facts-and-figures","an":2023},
+    {"nume":"Port of Antwerp-Bruges – statistici","url":"https://www.portofantwerpbruges.com/en/our-port/facts-figures","an":2023},
+    {"nume":"OpenStreetMap","url":"https://www.openstreetmap.org/copyright","an":2024}
+  ]
+}
